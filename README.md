@@ -1,0 +1,2 @@
+# Blue-Green_Deployment__using_AWS-Beanstalk_Terraform
+This project demonstrates Blue-green deployment using Beanstalk and Terraform, also how to provision and manage infrastructure as code using Terraform. It implements a Blue-Green deployment strategy to ensure seamless updates and quick rollbacks. AWS Elastic Beanstalk is used to handle application deployment, scaling, and environment management.
